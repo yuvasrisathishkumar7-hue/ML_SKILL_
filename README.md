@@ -101,3 +101,131 @@ Two separate Linear Regression models were developed to predict sales using Quan
 Based on the evaluation results, the Quantity model performs slightly better than the Discount model. However, both models have low R2 scores, indicating that these individual features have limited predictive power for sales.
 
 The project provides practical experience in data analysis, model training, prediction, evaluation, and visualization using Python and Scikit-learn.
+
+
+
+
+
+
+---
+
+
+
+# WEEK 2: CUSTOMER CHURN PREDICTION USING LOGISTIC REGRESSION
+
+---
+
+## DESCRIPTION
+
+This project focuses on predicting customer churn using Logistic Regression with the Telco Customer Churn Dataset. Python, Pandas, NumPy, Matplotlib, and Scikit-learn are used to load and analyze the dataset, preprocess the data, train a machine learning model, make predictions, and evaluate model performance.
+
+The model uses Tenure, Monthly Charges, Total Charges, Contract, and Internet Service as input features to predict whether a customer will leave the company or continue using its services.
+
+---
+
+## OBJECTIVES
+
+- Load the Telco Customer Churn dataset using Pandas.
+- Inspect the dataset using `head()`, `shape`, `columns`, and `dtypes`.
+- Select Tenure, Monthly Charges, Total Charges, Contract, and Internet Service as input features.
+- Select Churn as the target variable.
+- Handle missing values in the dataset.
+- Encode categorical features using One-Hot Encoding.
+- Split the dataset into training and testing sets.
+- Build and train a Logistic Regression model.
+- Predict customer churn as Yes or No.
+- Evaluate model performance using Accuracy and Confusion Matrix.
+- Visualize actual and predicted churn values.
+- Predict churn for a new customer.
+
+---
+
+## WORKFLOW
+
+```mermaid
+flowchart TD
+    A[LOAD DATASET] --> B[DATA INSPECTION]
+    B --> C[SELECT INPUT FEATURES]
+    C --> D[SELECT CHURN AS TARGET]
+    D --> E[HANDLE MISSING VALUES]
+    E --> F[ENCODE CATEGORICAL DATA]
+    F --> G[TRAIN TEST SPLIT]
+    G --> H[BUILD LOGISTIC REGRESSION MODEL]
+    H --> I[MODEL TRAINING]
+    I --> J[CHURN PREDICTION]
+    J --> K[MODEL EVALUATION]
+    K --> L[DATA VISUALIZATION]
+    L --> M[NEW CUSTOMER PREDICTION]
+```
+
+---
+
+## MODEL DEVELOPMENT
+
+**Logistic Regression Model**
+- Input Features (X) – Tenure, Monthly Charges, Total Charges, Contract, and Internet Service.
+- Target Variable (y) – Churn.
+- Algorithm – Logistic Regression.
+
+**Data Preprocessing:**
+- Missing values – Handled using Median and Mode.
+- Categorical Encoding – One-Hot Encoding.
+
+**Dataset Splitting:**
+- Training Data – 80%
+- Testing Data – 20%
+- Random State – 42
+
+---
+
+## MODEL EVALUATION
+
+The model is evaluated using the following metrics:
+
+- **Accuracy** – Measures the percentage of correctly predicted customer churn results.
+- **Confusion Matrix** – Shows the number of correct and incorrect predictions for each class.
+
+### Model Results
+
+| Evaluation | Logistic Regression Model |
+|---|---:|
+| Accuracy | 0.8041 (80.41%) |
+
+### Confusion Matrix
+
+| Actual / Predicted | No | Yes |
+|---|---:|---:|
+| No | 938 | 98 |
+| Yes | 178 | 195 |
+
+---
+
+## VISUALIZATIONS
+
+- Actual vs Predicted Customer Churn.
+- Confusion Matrix.
+
+---
+
+## NEW CUSTOMER PREDICTION
+
+**New Customer Details:**
+- Tenure = 12
+- Monthly Charges = 70
+- Total Charges = 840
+- Contract = Month-to-month
+- Internet Service = Fiber optic
+
+**Prediction = Yes**
+
+The customer is predicted to leave the company.
+
+---
+
+## CONCLUSION
+
+A Logistic Regression model was developed to predict customer churn using the Telco Customer Churn Dataset.
+
+The model achieved an accuracy of 80.41% on the testing data. It successfully predicts whether a customer will leave the company or continue using its services.
+
+The project provides practical experience in data preprocessing, categorical encoding, model training, prediction, evaluation, and visualization using Python and Scikit-learn.
