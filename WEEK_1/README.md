@@ -244,3 +244,4 @@ Based on the evaluation results, the Quantity model performs slightly better tha
 The project provides practical experience in dataset exploration, machine learning model development, prediction, evaluation, and visualization using Python and Scikit-learn.
 
 ---
+
