@@ -334,3 +334,147 @@ The clustering model is evaluated using the following method:
 ## CONCLUSION
 
 The K-Means Clustering algorithm was successfully implemented to group customers based on their annual income and spending behaviour. Five customer segments were identified using the Elbow Method. The Silhouette Score of 0.5547 indicates a reasonable clustering result. This segmentation helps understand different customer groups and their spending patterns.
+
+
+
+---
+
+# WEEK 4: ELECTRIC VEHICLE PRICE PREDICTION USING RIDGE REGRESSION
+
+---
+
+## DESCRIPTION
+
+This project focuses on predicting electric vehicle prices using Ridge Regression with the Indian Electric Vehicle Dataset. Python, Pandas, NumPy, Matplotlib, and Scikit-learn are used to load and analyze the dataset, preprocess the data, train a machine learning model, make predictions, and evaluate model performance.
+
+The Ridge Regression model uses Range, Power, Battery, Brand, and Model as input features to predict electric vehicle prices. Different alpha values are tested to identify the best model performance.
+
+---
+
+## OBJECTIVES
+
+- Load the Indian Electric Vehicle dataset using Pandas.
+- Inspect the dataset using `head()`, `tail()`, `shape`, `info()`, and `describe()`.
+- Check missing values and duplicate records.
+- Select Range, Power, Battery, Brand, and Model as input features.
+- Select Price as the target variable.
+- Encode categorical features using One-Hot Encoding.
+- Split the dataset into training and testing sets.
+- Standardize the input features using StandardScaler.
+- Build and train a Ridge Regression model.
+- Test different alpha values.
+- Predict electric vehicle prices using the trained model.
+- Evaluate model performance using MAE, RMSE, and R2 Score.
+- Compare training and testing performance to understand overfitting.
+- Visualize actual and predicted vehicle prices.
+
+---
+
+## WORKFLOW
+
+```mermaid
+flowchart TD
+    A[LOAD DATASET] --> B[DATA INSPECTION]
+    B --> C[CHECK MISSING VALUES]
+    C --> D[ENCODE CATEGORICAL DATA]
+    D --> E[SELECT INPUT FEATURES]
+    E --> F[SELECT PRICE AS TARGET]
+    F --> G[TRAIN TEST SPLIT]
+    G --> H[FEATURE STANDARDIZATION]
+    H --> I[BUILD RIDGE REGRESSION MODEL]
+    I --> J[MODEL TRAINING]
+    J --> K[PRICE PREDICTION]
+    K --> L[TEST DIFFERENT ALPHA VALUES]
+    L --> M[MODEL EVALUATION]
+    M --> N[DATA VISUALIZATION]
+```
+
+---
+
+## MODEL DEVELOPMENT
+
+**Ridge Regression Model**
+- Input Features (X) – Range, Power, Battery, Brand, and Model.
+- Target Variable (y) – Price.
+- Algorithm – Ridge Regression.
+- Feature Scaling – StandardScaler.
+
+**Data Preprocessing:**
+- Missing Values – No missing values found.
+- Duplicate Records – No duplicate records found.
+- Categorical Encoding – One-Hot Encoding.
+
+**Dataset Splitting:**
+- Training Data – 80%
+- Testing Data – 20%
+- Random State – 42
+
+**Alpha Values:**
+- 0.01, 0.1, 1, 10, 100.
+- Best Alpha – 0.1.
+
+---
+
+## MODEL EVALUATION
+
+The model is evaluated using the following metrics:
+
+- **Mean Absolute Error (MAE)** – Measures the average absolute difference between actual and predicted vehicle prices.
+- **Root Mean Squared Error (RMSE)** – Measures prediction errors by giving more importance to larger errors.
+- **R2 Score** – Measures how well the model explains variations in vehicle prices.
+
+### Model Results
+
+| Evaluation | Ridge Regression Model |
+|---|---:|
+| Best Alpha | 0.1 |
+| MAE | 11.3096 |
+| RMSE | 14.9457 |
+| R2 Score | 0.5745 |
+
+### Training Results
+
+| Evaluation | Training Result |
+|---|---:|
+| MAE | 0.3741 |
+| RMSE | 0.4896 |
+| R2 Score | 0.9994 |
+
+---
+
+## VISUALIZATIONS
+
+- Alpha vs R2 Score.
+- Alpha vs RMSE.
+- Alpha vs MAE.
+- Actual Price vs Predicted Price.
+
+---
+
+## NEW VEHICLE PRICE PREDICTION
+
+The trained Ridge Regression model is used to predict electric vehicle prices based on the selected vehicle attributes.
+
+**First Five Predicted Prices:**
+
+- 34.7239
+- 26.6400
+- 25.1241
+- 41.0737
+- 1.5742
+
+---
+
+## CONCLUSION
+
+A Ridge Regression model was developed to predict electric vehicle prices using the Indian Electric Vehicle Dataset.
+
+Different alpha values were tested to identify the best model. The model achieved a testing MAE of 11.3096, RMSE of 14.9457, and R2 Score of 0.5745 with an alpha value of 0.1.
+
+The training and testing results show a difference in model performance, indicating that the model may be overfitting. The project provides practical experience in data preprocessing, categorical encoding, feature standardization, model training, prediction, evaluation, and visualization using Python and Scikit-learn.
+
+---
+
+
+
+
